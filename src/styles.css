@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --grad: linear-gradient(120deg,#6366f1, #22d3ee, #f472b6); }
+.bg-aurora {
+  background: radial-gradient(60rem 30rem at 10% 10%, rgba(99,102,241,.25), transparent),
+              radial-gradient(50rem 25rem at 90% 10%, rgba(34,211,238,.18), transparent),
+              radial-gradient(60rem 30rem at 30% 90%, rgba(244,114,182,.18), transparent);
+}
+.glass {
+  backdrop-filter: blur(14px);
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.neon-border { box-shadow: 0 0 0 1px rgba(255,255,255,0.1), 0 0 30px rgba(99,102,241,0.35) inset; }
+.btn { @apply px-4 py-2 rounded-2xl font-semibold hover:scale-[1.02] active:scale-95 transition; }
+.btn-primary { @apply btn bg-indigo-500 hover:bg-indigo-400; }
+.btn-ghost { @apply btn bg-white/5 hover:bg-white/10; }
+.input { @apply w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 focus:outline-none focus:border-indigo-400; }
+.card { @apply glass rounded-3xl p-6 shadow-soft; }
